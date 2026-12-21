@@ -29,7 +29,7 @@ This project explores the Global Superstore dataset to understand sales performa
 - No exact duplicate rows were found.
 - Missing Postal Code values were labelled `Not provided`.
 - The dataset contains a `Segment` column rather than a `Department` column, so the project uses segment-wise sales analysis.
-  DataSet : global_superstore_2016.xlsx
+- DataSet : global_superstore_2016.xlsx
 ---
 
 **Internship:** SkillNexis – Data Science with Python  

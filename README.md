@@ -23,28 +23,6 @@ This project explores the Global Superstore dataset to understand sales performa
 - Pandas
 - OpenPyXL
 
-## Project Files
-
-| File | Description |
-|---|---|
-| `Global_Superstore_Week1_Analysis.xlsx` | Cleaned data, summaries, formulas, charts, and dashboard |
-| `analysis.py` | Python script used to prepare the analysis workbook |
-| `global_superstore_2016.xlsx` | Original dataset |
-
-## Run the Python Script
-
-Install the required packages:
-
-```bash
-pip install pandas openpyxl
-```
-
-Run the script:
-
-```bash
-python analysis.py
-```
-
 ## Dataset Notes
 
 - The dataset contains 51,290 order records.
